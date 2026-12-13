@@ -46,3 +46,19 @@ int main() {
 
     return 0;
 }
+
+
+
+
+
+With break:
+1. Check Ram → Not matching.
+2. Check Krishna → Matching!
+3. Display Krishna's details.
+4. break terminates the loop.
+Without break:
+1. Check Ram → Not matching.
+2. Check Krishna → Matching!
+3. Display Krishna's details.
+4. Continue checking Arun.
+5. Finish the loop.
