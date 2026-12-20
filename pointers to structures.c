@@ -20,7 +20,7 @@ int main()
 
     p->marks = p->marks + 15;
 
-    printf("%d\n", s.rollno); here u can use s1 p->rollno
+    printf("%d\n", s.rollno); here u can use  p->rollno
     printf("%d\n", s.marks);  and p->marks
 
     return 0;
