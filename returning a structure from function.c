@@ -44,12 +44,12 @@ struct Employee updateSalary(struct Employee e)
 
 int main()
 {
-    struct Employee emp;
+    struct Employee updated_emp;
 
     printf("Enter employee ID and salary:\n");
     scanf("%d %f", &emp.id, &emp.salary);
 
-    emp = updateSalary(emp);
+    updated_emp = updateSalary(emp);
 
     printf("\nUpdated Employee Details:\n");
     printf("ID: %d\n", emp.id);
